@@ -17,7 +17,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo "Checking out branch: ${params.BRANCH_NAME}"
-                git branch: "${params.BRANCH_NAME}", url: 'https://github.com/yourusername/CSC441-lab4.git'
+                git branch: "${params.BRANCH_NAME}", url: 'https://github.com/sameernoor-maker/CSC441-lab4.git'
             }
         }
 
